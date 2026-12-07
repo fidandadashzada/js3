@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8"/>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+        <title>Task 3</title>
+        <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="reset.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css"
+            integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg=="
+            crossorigin="anonymous" referrerpolicy="no-referrer">
+         <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    </head>
+    <body>
+        <header><div class="mobil">
+            <a href="">Menim saytim</a>
+            <i class="fa-solid fa-bars" id="bar" onclick="aciq()"></i>
+            <div class="menyu" id="menyu">
+                <div data-aos="fade-right" data-aos-offset="300" data-aos-easing="ease-in-sine">
+                    <menu>
+                        <i class="fa-regular fa-circle-xmark" id="baglaBtn" onclick="bagli()"></i>
+                        <li><a href="">Esas sehife</a></li>
+                        <li><a href="">Haqqimda</a></li>
+                        <li><a href="">Elaqe</a></li>
+                        <li><a href="">Qeydiyyat</a></li>
+                    </menu>
+                </div>
+            </div>
+        </div>
+        <div class="desktop">
+            <a href="">Menim saytim</a>
+            <menu>
+                <li><a href="">Esas Sehife</a></li>
+                <li><a href="">Haqqimda</a></li>
+                <li><a href="">Elaqe</a></li>
+                <li><a href="">Qeydiyyat</a></li>
+            </menu>
+        </div>
+    </header>
+    <main>
+        <div class="container">
+            <div class="left">
+                <button type="button" id="daxilol" onclick="daxil()">DAXIL OL</button>
+            </div>
+            <div class="right">
+                <div id="melumat">
+                    <h2>Sexsi Melumatlar</h2>
+                    <div class="text">
+                        <p id="ad1">AD:</p>
+                        <p id="soyad1">SOYAD:</p>
+                        <p id="yas1">YAS:</p>
+                        <p id="email1">EMAIL:</p>
+                        <p id="universitet1">UNIVERSITET:</p>
+                        <p id="ixtisas1">IXTISAS:</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div id="delboardoverlay" class="hidden fixed inset-0 z-50 items-end justify-center sm:items-center sm:p-6">
+            <div data-close="" onclick="bagla()" class="absolute inset-0 bg-neutral-950/40 backdrop-blur-xs"></div>
+            <div role="dialog" id="del-board-panel" aria-modal="true" aria-labelledby="del-board-title"
+                aria-describedby="del-board-desc"
+                class="relative flex h-80 w-full flex-col overflow-hidden rounded-t-2xl bg-white shadow-2xl ring-1 ring-neutral-950/10 sm:max-h-[calc(100dvh-3rem)] sm:max-w-md sm:rounded-2xl dark:bg-neutral-900 dark:ring-neutral-800">
+                <div class="min-h-0 grow overflow-y-auto px-5 pt-6 sm:px-6">
+                    <h1>Melumatlarinizi daxil edin:</h1>
+        
+                    <div id="qeydiyat" class="flex flex-col gap-3 mt-4">
+                        <input type="text" placeholder="Ad" id="ad" />
+                        <input type="text" placeholder="Soyad" id="soyad" />
+                        <input type="text" placeholder="Yas" id="yas" />
+                        <input type="text" placeholder="Email" id="email" />
+                        <input type="text" placeholder="Universitet" id="universitet" />
+                        <input type="text" placeholder="Ixtisas" id="ixtisas" />
+        
+                        <button onclick="gonder()" style="background-color: red; padding: 5px 0; color: white;">Gonder</button>
+        
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    <footer></footer>
+
+
+        <script src="script.js"></script>
+    </body>
+</html>

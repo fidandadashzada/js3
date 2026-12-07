@@ -1,0 +1,90 @@
+.desktop{display: none;}
+body{background-color: rgb(230, 230, 222);}
+.mobil{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    position: relative;
+    height: 5vh;
+}
+.mobil .menyu {
+    display: none;
+    background-color: lightpink;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 50%;
+    height: 100vh;
+    z-index: 1;
+}
+.menyu menu{padding: 20px;}
+.menyu li{padding: 5px 0;}
+.menyu li a{
+    display: inline-block;
+    border: 1px solid orchid;
+    background-color: orchid;
+    color: white;
+    width: 120px;
+    padding: 5px 0;
+    margin: 5px 0;
+    text-align: center;
+}
+.container{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+}
+.left {
+    height: 10vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.right{
+    height: 70vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.left button {
+    padding: 10px 30px;
+    background-color: orchid;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+
+
+
+
+
+@media only screen and (min-width: 768px) {
+    .mobil{display: none;}
+    .desktop{
+        display: flex;
+        align-items: center;
+        justify-content: space-around;
+    }
+    menu{
+        display: flex;
+        align-items: center;
+        gap: 13px;
+    }
+    menu li a {
+        display: inline-block;
+        border: 1px solid orchid;
+        background-color: orchid;
+        color: white;
+        width: 120px;
+        margin: 5px 0;
+        text-align: center;
+    }
+    .container{
+        flex-direction: row;
+    }
+    .left,.right{width: 50%; height: 85vh;}
+}
